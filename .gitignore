@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# MediaPipe model (auto-downloaded)
+hand_landmarker.task
+
+# Google OAuth secrets
+credentials.json
+token.pickle
+
+# Saved drawings
+cizim_*.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
